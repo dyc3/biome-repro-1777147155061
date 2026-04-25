@@ -1,0 +1,25 @@
+{
+	"$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+	"root": true,
+	"linter": {
+		"enabled": true,
+		"rules": {
+			"recommended": false,
+			"suspicious": {
+				"noDebugger": "error"
+			}
+		}
+	},
+	"overrides": [
+		{
+			"includes": ["foo/**"],
+			"linter": {
+				"rules": {
+					"suspicious": {
+						"noDebugger": "off"
+					}
+				}
+			}
+		}
+	]
+}
